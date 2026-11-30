@@ -5,7 +5,7 @@ description: Proxy for astral-sh/setup-uv
 inputs:
   version:
     description: The version of uv to install, e.g., `0.5.0`, `latest`, or `latest-known`. Ignored when `version-file` is set.
-    default: 0.13.5
+    default: 0.13.10
   version-file:
     description: Path to a file containing the version of uv to install, e.g., uv.toml, pyproject.toml, .tool-versions, requirements.txt or uv.lock. Defaults to searching for uv.toml and if not found pyproject.toml.
     default: ""
